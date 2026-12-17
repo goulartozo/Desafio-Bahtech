@@ -1,10 +1,14 @@
 import styles from "../Header/styles.module.css";
 
-export function Header() {
+type HeaderProps = {
+     onNewClient: () => void;
+};
+
+export function Header({ onNewClient }: HeaderProps) {
      return (
           <section className={styles.section}>
                <span>Clientes</span>
-               <button>Novo Cliente</button>
+               <button type="button" onClick={onNewClient}>Novo Cliente</button>
           </section>
      );
 }
