@@ -116,9 +116,9 @@ export function ModalNewClient({
                                         updateField("cpf", event.target.value)
                                    }
                                    required
-                                   pattern="\d{3}\.?\d{3}\.?\d{3}-?\d{2}"
-                                   maxLength={14}
-                                   title="Digite um CPF válido, ex: 123.456.789-09"
+                                   pattern="\d{}"
+                                   maxLength={11}
+                                   title="Digite um CPF válido, ex: 12345678909"
                                    type="text"
                                    value={form.cpf}
                               />
