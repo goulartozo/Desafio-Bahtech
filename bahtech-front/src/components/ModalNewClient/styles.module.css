@@ -42,7 +42,7 @@
 
 .field span {
      display: inline;
-     color: #bd3448;
+     color: #000000;
 }
 
 .field input {
@@ -73,6 +73,12 @@
      margin-top: 0.8rem;
 }
 
+.error {
+     grid-column: 1 / -1;
+     color: #bd3448;
+     font-size: 1.4rem;
+}
+
 .actions button {
      min-height: 4.2rem;
      padding: 0.9rem 1.8rem;
@@ -91,6 +97,11 @@
 .save {
      background: #684394;
      color: #fff;
+}
+
+.field:has(input:required) .label::after {
+     content: " *";
+     color: rgb(255, 0, 0);
 }
 
 @media (max-width: 560px) {

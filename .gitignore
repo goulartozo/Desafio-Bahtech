@@ -1,0 +1,12 @@
+# Node / Vite
+bahtech-front/node_modules/
+bahtech-front/dist/
+bahtech-front/.env.local
+
+# Maven / Java
+bahtech-api/target/
+
+# Local secrets and IDE state
+.env
+.idea/
+.vscode/
